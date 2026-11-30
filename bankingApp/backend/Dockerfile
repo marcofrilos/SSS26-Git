@@ -4,7 +4,7 @@ FROM python:3.13-slim
 # download git & clone repo
 RUN apt-get update && apt-get install -y git && rm -rf /var/lib/apt/lists/*
 
-RUN git clone https://github.com/mmenapace/SomeBankingApp /app_repo
+RUN git clone -b develop https://github.com/mmenapace/SomeBankingApp /app_repo
 
 # Impostiamo la working directory nella cartella del backend all'interno del repo clonato
 WORKDIR /app_repo/backend

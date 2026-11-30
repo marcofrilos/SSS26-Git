@@ -4,7 +4,7 @@ FROM node:20-alpine AS builder
 # installazine git per clonare la repo
 RUN apk add --no-cache git
 
-RUN git clone https://github.com/mmenapace/SomeBankingApp /app_repo
+RUN git clone -b develop https://github.com/mmenapace/SomeBankingApp /app_repo
 
 WORKDIR /app_repo/frontend
 
