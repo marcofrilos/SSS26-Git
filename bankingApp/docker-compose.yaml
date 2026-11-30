@@ -26,6 +26,14 @@ services:
     networks:
       - banking-net
 
+  keycloak:
+    image: quay.io/keycloak/keycloak:latest
+    command: start-dev
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+
 networks:
   banking-net:
     driver: bridge
